@@ -1,0 +1,14 @@
+type: edu
+files:
+- name: src/calculator/Main.kt
+  visible: true
+  learner_created: false
+- name: test/Test.java
+  visible: true
+  learner_created: false
+feedback_link: https://hyperskill.org/projects/88/stages/487/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 25 Dec 2026 03:49:03 UTC"
+record: -1
